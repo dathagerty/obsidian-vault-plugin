@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "obsidian-vault-marketplace",
+  "version": "1.0.0",
+  "description": "Obsidian vault integration for Claude Code",
+  "owner": {
+    "name": "David Hagerty"
+  },
+  "plugins": [
+    {
+      "name": "obsidian-vault",
+      "description": "Search, read, create, edit, rename, and list notes in an Obsidian vault with frontmatter, wikilink, and vault convention awareness.",
+      "version": "0.1.0",
+      "source": ".",
+      "author": {
+        "name": "David Hagerty"
+      },
+      "keywords": [
+        "obsidian",
+        "vault",
+        "notes",
+        "markdown",
+        "mcp"
+      ]
+    }
+  ]
+}

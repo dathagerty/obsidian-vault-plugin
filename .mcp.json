@@ -5,7 +5,7 @@
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/server/dist/index.js",
         "--vault",
-        "/path/to/vault"
+        "${OBSIDIAN_VAULT_PATH}"
       ]
     }
   }

@@ -20,7 +20,11 @@ const { values } = parseArgs({
 
 const rawVaultPath = values.vault as string | undefined;
 if (!rawVaultPath) {
-  console.error("Usage: obsidian-vault-mcp --vault <path> [--model <model-id>]");
+  console.error(
+    "Usage: obsidian-vault-mcp --vault <path> [--model <model-id>]\n\n" +
+      "Set the OBSIDIAN_VAULT_PATH environment variable to your vault's absolute path,\n" +
+      "e.g.: export OBSIDIAN_VAULT_PATH=\"$HOME/my-vault\""
+  );
   process.exit(1);
 }
 const vaultPath: string = rawVaultPath;
