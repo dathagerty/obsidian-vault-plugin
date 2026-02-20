@@ -33,8 +33,10 @@ export function registerSearchTool(server: McpServer, vault: Vault): void {
       const content = await vault.readNote(file);
       const { frontmatter, body } = parseNote(content);
       const relPath = vault.relativePath(file);
-      const title = (frontmatter.title as string) || basename(file, ".md");
-      const tags: string[] = Array.isArray(frontmatter.tags) ? frontmatter.tags : [];
+      const title = typeof frontmatter.title === "string" ? frontmatter.title : basename(file, ".md");
+      const tags: string[] = Array.isArray(frontmatter.tags)
+        ? frontmatter.tags.filter((t): t is string => typeof t === "string")
+        : [];
 
       let score = 0;
 
