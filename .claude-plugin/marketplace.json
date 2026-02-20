@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "description": "Obsidian vault integration for Claude Code",
   "owner": {
-    "name": "David Hagerty"
+    "name": "David Hagerty",
+    "email": "david@dathagerty.com"
   },
   "plugins": [
     {
@@ -13,8 +14,10 @@
       "version": "0.1.0",
       "source": ".",
       "author": {
-        "name": "David Hagerty"
+        "name": "David Hagerty",
+        "email": "david@dathagerty.com"
       },
+      "category": "productivity",
       "keywords": [
         "obsidian",
         "vault",
