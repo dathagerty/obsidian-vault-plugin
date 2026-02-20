@@ -12,7 +12,7 @@
       "name": "obsidian-vault",
       "description": "Search, read, create, edit, rename, and list notes in an Obsidian vault with frontmatter, wikilink, and vault convention awareness.",
       "version": "0.1.0",
-      "source": ".",
+      "source": "./",
       "author": {
         "name": "David Hagerty",
         "email": "david@dathagerty.com"
