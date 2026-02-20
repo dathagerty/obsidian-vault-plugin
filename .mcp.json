@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "obsidian-vault": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/dist/index.js",
+        "--vault",
+        "/path/to/vault"
+      ]
+    }
+  }
+}

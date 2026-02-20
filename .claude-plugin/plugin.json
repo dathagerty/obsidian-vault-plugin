@@ -1,0 +1,5 @@
+{
+  "name": "obsidian-vault",
+  "version": "0.1.0",
+  "description": "Obsidian vault integration for Claude Code — search, read, create, edit, rename, and list notes with frontmatter, wikilink, and vault convention awareness."
+}
