@@ -1,2 +1,5 @@
 node_modules/
 server/dist/
+
+# Override global gitignore — committed esbuild bundle for zero-setup installs
+!/dist/

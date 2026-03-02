@@ -3,7 +3,7 @@
     "obsidian-vault": {
       "command": "node",
       "args": [
-        "${CLAUDE_PLUGIN_ROOT}/server/dist/index.js",
+        "${CLAUDE_PLUGIN_ROOT}/dist/server.mjs",
         "--vault",
         "${OBSIDIAN_VAULT_PATH}"
       ]
