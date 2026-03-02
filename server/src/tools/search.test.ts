@@ -80,6 +80,22 @@ Need to update the homepage design.`);
     expect(results[0].snippet).toContain("homepage");
   });
 
+  it("handles numeric frontmatter title without crashing", async () => {
+    await addNote(vault, "notes/numeric-title", `---
+title: 42
+tags:
+  - test
+---
+A note whose title is a number.`);
+
+    const results = await callSearch({ query: "number", limit: 20 });
+    expect(results.length).toBeGreaterThan(0);
+    // Should fall back to filename since title is not a string
+    const match = results.find((r: { path: string }) => r.path === "notes/numeric-title.md");
+    expect(match).toBeDefined();
+    expect(match.title).toBe("numeric-title");
+  });
+
   it("respects limit", async () => {
     const results = await callSearch({ query: "cooking", limit: 1 });
     expect(results.length).toBeLessThanOrEqual(1);
